@@ -10,7 +10,7 @@ tags: [git]
 
 GitDocumentDB is compatible with Git. Distributed multi-primary databases and efficient CI/CD are inherited features from Git.
 
-<img src="/img/fully_automated_small.png" alt="fully automated" width="400px" />
+<img src={require("@site/static/img/fully_automated_small.png").default} alt="fully automated" width="400px" />
 
 ## Pros: 
 - It automates Git synchronization workflows by resolving transactional and consistency conflicts, besides revision conflicts. 

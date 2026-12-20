@@ -18,7 +18,7 @@ Git is a kind of conflict-free replicated data type(CRDT), a model for updating 
 
 Git isn't commonly referred to as CRDT, but it has aspects of CRDT from multiple perspectives. I've seen this discussion on social networking sites on rare occasions. However, they made no specific comparison between Git and existing CRDTs(*).
 
-<img src="/img/serial_consistency_constraints_commit_graph_tegaki.png" alt="Commit graph of Git" width="540px" />
+<img src={require("@site/static/img/serial_consistency_constraints_commit_graph_tegaki.png").default} alt="Commit graph of Git" width="540px" />
 
 First, Git has a feature of a Multi-Value register (MV-Register).  MV-Register is a type of CRDT in that one piece of data has multiple revisions, so editing in various places at the same time does not destroy the data.
 

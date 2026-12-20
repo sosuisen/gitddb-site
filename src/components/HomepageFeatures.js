@@ -1,5 +1,7 @@
 import React from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './HomepageFeatures.module.css';
 
 const FeatureList = [
@@ -9,7 +11,7 @@ const FeatureList = [
     description: (
       <>
       Distributed multi-primary database that can work in offline and online. <br />
-      <a href='https://gitddb.com/blog/offline-capable'>See more.</a>
+      <Link to='/blog/offline-capable'>See more.</Link>
       </>
     ),
   },
@@ -49,7 +51,7 @@ function Feature({Svg, title, description, imgPath}) {
   return (
     <div className={clsx('col col--3')}>
       <div className="text--center">
-        <img src={imgPath} alt={title} />
+        <img src={useBaseUrl(imgPath)} alt={title} />
       </div>
       <div className="text--center padding-horiz--md">
         <h3>{title}</h3>
