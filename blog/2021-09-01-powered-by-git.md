@@ -10,7 +10,7 @@ tags: [git]
 
 There is a growing Git ecosystem where tools are interconnected around Git's data storage. GitDocumentDB is a Git-based database API developed to make it easier to integrate the Git ecosystem into your apps.
 
-<img src="/img/powered_by_git_small.png" alt="Powered by Git" width="400px" />
+<img src={require("@site/static/img/powered_by_git_small.png").default} alt="Powered by Git" width="400px" />
 
 Git is increasingly being applied to software development and website building (CMS), design, collaborative editing, journals, and more because it helps manage files and their change history in a distributed manner.
 

@@ -2,8 +2,8 @@
 module.exports = {
   title: 'GitDocumentDB',
   tagline: 'Offline-first Database that Syncs with Git',
-  url: 'https://gitddb.com/',
-  baseUrl: '/',
+  url: 'https://sosuisen.github.io',
+  baseUrl: '/git-documentdb/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.ico',

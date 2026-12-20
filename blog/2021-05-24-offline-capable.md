@@ -20,4 +20,4 @@ You are free from the internet connection.
 You can store your data in distributed place.  
 Moreover,  you can synchronize your distributed data with each other when online. 
 
-[GitDocumentDB](https://gitddb.com) is the offline-first database that realizes these concepts.
+[GitDocumentDB](/) is the offline-first database that realizes these concepts.
